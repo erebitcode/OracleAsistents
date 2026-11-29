@@ -3,3 +3,5 @@ sudo docker exec -it oracle-free sqlplus sys/YourStrongPassword123@//localhost:1
 ssh root@77.216.141.227   ssh root@77.216.141.227
 
 jdbc:oracle:thin:@77.216.141.227:1521:FREE
+
+code
